@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "16670893202",
+    "project_id": "restaurantcanaan-4da80",
+    "storage_bucket": "restaurantcanaan-4da80.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:16670893202:android:e25cafc503e3515cdaf24b",
+        "android_client_info": {
+          "package_name": "com.example.canaan"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDgCuZ6Ht266F1KGquDNQV3YmSneo2faj8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
